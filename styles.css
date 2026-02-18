@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4b1979, #8c4bff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container {
+    width: 600px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 35px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.calendar-header button {
+    background: linear-gradient(135deg, #a64ff6, #6f00ff);
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.calendar-header h2 {
+    font-size: 1.5em;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    width: 100%;
+}
+
+.day {
+    padding: 15px 0;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.12);
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    text-align: center;
+}
+
+.day:hover {
+    transform: scale(1.05);
+}
+
+.day.empty {
+    background: transparent;
+    cursor: default;
+}
+
+/* Heatmap colors for completion levels */
+.day.completed-1 { background-color: #c6f6d5; color: #000; }
+.day.completed-2 { background-color: #9ae6b4; color: #000; }
+.day.completed-3 { background-color: #68d391; color: #000; }
+.day.completed-4 { background-color: #48bb78; color: #fff; }
+.day.completed-5 { background-color: #38a169; color: #fff; }
+
+footer {
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+.habit-summary {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+    text-align: center;
+}
+
+.habit-summary h3 {
+    margin-bottom: 10px;
+}
+
+.habit-summary p {
+    margin: 5px 0;
+}
